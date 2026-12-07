@@ -68,7 +68,7 @@ export default function App() {
             <Experience experience={experience} />
             <Education education={education} />
             <Certifications certifications={certifications} />
-            <Contact email={email} socials={socials} />
+            <Contact email={email} socials={socials} resume={profile.resume} />
           </>
         )}
       </main>

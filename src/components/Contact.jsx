@@ -1,6 +1,10 @@
-export default function Contact({ email, socials }) {
-  const x = socials.find((social) => social.label === 'X');
-  const handle = x ? '@' + x.href.split('/').pop() : '';
+export default function Contact({ email, socials, resume }) {
+  const profileNames = {
+    GitHub: 'Sharad64i',
+    LinkedIn: 'Sharad Krishna Singh',
+    LeetCode: 'Shara64e',
+    X: '@Sharad64e',
+  };
 
   return (
     <section id="contact" className="contact-page__section">
@@ -10,30 +14,44 @@ export default function Contact({ email, socials }) {
             <span aria-hidden="true">✉</span> Get in Touch
           </a>
           <h1>Contact<span className="contact-page__spark" aria-hidden="true">✳</span></h1>
-          <p className="contact-page__intro">Reach me by email or on X.</p>
+          <p className="contact-page__intro">Reach me by email or find me across my profiles.</p>
 
-          <dl className="contact-card">
-            <div className="contact-card__row">
-              <dt><span className="contact-card__icon contact-card__icon--mail" aria-hidden="true">✉</span> Gmail</dt>
-              <dd><a href={`mailto:${email}`}>{email}</a></dd>
-              <a className="contact-card__action" href={`mailto:${email}`} aria-label="Send an email">↗</a>
-            </div>
-            {x && (
-              <div className="contact-card__row">
-                <dt><span className="contact-card__icon" aria-hidden="true">𝕏</span> X</dt>
-                <dd><a href={x.href} target="_blank" rel="noopener noreferrer">{handle}</a></dd>
-                <a className="contact-card__action" href={x.href} target="_blank" rel="noopener noreferrer" aria-label="Open X profile">↗</a>
-              </div>
-            )}
-          </dl>
+          <div className="contact-card">
+            <table className="contact-table">
+              <caption className="visually-hidden">Contact details, profiles, and resume</caption>
+              <thead>
+                <tr><th scope="col">Channel</th><th scope="col">Profile</th><th scope="col">Link</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Email</th>
+                  <td>{email}</td>
+                  <td><a className="contact-table__action" href={`mailto:${email}`}>Send ↗</a></td>
+                </tr>
+                {socials.map((social) => (
+                  <tr key={social.label}>
+                    <th scope="row">{social.label}</th>
+                    <td>{profileNames[social.label] || social.href}</td>
+                    <td><a className="contact-table__action" href={social.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${social.label} profile in a new tab`}>Open ↗</a></td>
+                  </tr>
+                ))}
+                <tr>
+                  <th scope="row">Resume</th>
+                  <td>PDF</td>
+                  <td><a className="contact-table__action" href={`${import.meta.env.BASE_URL}${resume}`} download>Download ↓</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <figure className="contact-page__visual">
           <img
-            src={`${import.meta.env.BASE_URL}images/sharad_anime_cutout.svg`}
-            alt="Anime-style illustration of Sharad with creative stationery and art details"
-            width="1427"
-            height="1060"
+            src={`${import.meta.env.BASE_URL}images/contact-chase-scene.png`}
+            alt="Anime-style illustration of friends chasing Sharad as he carries a laptop"
+            width="1756"
+            height="896"
+            loading="lazy"
           />
         </figure>
       </div>
