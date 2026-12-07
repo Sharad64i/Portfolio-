@@ -11,7 +11,7 @@
   --faint: #5c6579;
   --btn-bg: #edeff4;
   --btn-text: #0a0d14;
-  --accent: #4c8df6;
+  --accent: #2fc6a6;
 }
 
 [data-theme='light'] {
@@ -25,7 +25,7 @@
   --faint: #9aa2ae;
   --btn-bg: #14171c;
   --btn-text: #f7f8fa;
-  --accent: #2563eb;
+  --accent: #14856f;
 }
 
 :root {
