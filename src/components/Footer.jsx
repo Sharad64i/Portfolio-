@@ -1,6 +1,6 @@
-export default function Footer({ name, socials, email }) {
+export default function Footer({ name, socials, email, page }) {
   return (
-    <footer className="footer">
+    <footer className={`footer${page === 'contact' ? ' footer--contact' : ''}`}>
       <div className="container footer__inner">
         <p>
           © {new Date().getFullYear()} {name}

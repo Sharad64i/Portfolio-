@@ -69,7 +69,7 @@ export default function App() {
         )}
         {route.page === 'contact' && <Contact email={email} socials={socials} />}
       </main>
-      <Footer name={profile.name} socials={socials} email={email} />
+      <Footer name={profile.name} socials={socials} email={email} page={route.page} />
     </>
   );
 }
