@@ -13,7 +13,6 @@ export default function Skills({ skills }) {
                 <tr>
                   <th scope="col">Area</th>
                   <th scope="col">Skills &amp; tools</th>
-                  <th scope="col">Artwork</th>
                 </tr>
               </thead>
               <tbody>
@@ -22,13 +21,6 @@ export default function Skills({ skills }) {
                     <th scope="row">{skill.group}</th>
                     <td>
                       <p className="skill-table__items">{skill.items.join(', ')}</p>
-                    </td>
-                    <td>
-                      <div className="skill-table__art" aria-label={`Artwork for ${skill.group}`}>
-                        {skill.images.map((image) => (
-                          <img key={image.src} src={image.src} alt={image.alt} loading="lazy" />
-                        ))}
-                      </div>
                     </td>
                   </tr>
                 ))}

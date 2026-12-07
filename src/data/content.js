@@ -29,56 +29,30 @@ export const skills = [
   {
     group: 'Languages',
     items: ['C++', 'Python', 'JavaScript', 'TypeScript', 'SQL'],
-    images: [
-      { src: 'images/character-collection/shinchan_studying.svg', alt: 'Character studying' },
-      { src: 'images/character-collection/blond_warrior_sunset.svg', alt: 'Warrior at sunset' },
-    ],
   },
   {
     group: 'AI & Generative AI',
     items: ['LLMs', 'Prompt Engineering', 'RAG', 'LangChain', 'LangGraph', 'AI Agents', 'Tool Calling', 'Embeddings', 'Semantic Search'],
-    images: [
-      { src: 'images/character-collection/batman_silhouette.svg', alt: 'Batman silhouette' },
-      { src: 'images/character-collection/tom_gangster.svg', alt: 'Tom in a gangster outfit' },
-    ],
   },
   {
     group: 'Vector Databases & Search',
     items: ['ChromaDB', 'FAISS', 'Vector Search', 'Similarity Search'],
-    images: [
-      { src: 'images/character-collection/white_dog_with_flowers.svg', alt: 'White dog holding flowers' },
-    ],
   },
   {
     group: 'Backend',
     items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'JWT Authentication'],
-    images: [
-      { src: 'images/character-collection/blond_cloaked_warrior.svg', alt: 'Cloaked warrior' },
-      { src: 'images/character-collection/tom_and_jerry.svg', alt: 'Tom and Jerry' },
-    ],
   },
   {
     group: 'Databases',
     items: ['MongoDB', 'PostgreSQL', 'Redis'],
-    images: [
-      { src: 'images/character-collection/snoopy_on_doghouse.svg', alt: 'Snoopy on a doghouse' },
-    ],
   },
   {
     group: 'Frontend',
     items: ['React.js', 'Next.js', 'Tailwind CSS'],
-    images: [
-      { src: 'images/character-collection/illustrator_girl.svg', alt: 'Illustrator character' },
-      { src: 'images/character-collection/snoopy_front.svg', alt: 'Snoopy portrait' },
-    ],
   },
   {
     group: 'Cloud & DevOps',
     items: ['AWS', 'Docker', 'Git', 'GitHub', 'CI/CD'],
-    images: [
-      { src: 'images/character-collection/ice_bear_with_coffee.svg', alt: 'Ice Bear with coffee' },
-      { src: 'images/character-collection/ramen_shop_customer.svg', alt: 'Ramen shop visitor' },
-    ],
   },
 ];
 
