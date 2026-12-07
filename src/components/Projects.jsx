@@ -1,3 +1,4 @@
+import { characterArt } from '../data/content.js';
 import Section from './Section.jsx';
 import TagList from './TagList.jsx';
 
@@ -35,6 +36,21 @@ export default function Projects({ projects }) {
             )}
           </article>
         ))}
+      </div>
+
+      <div className="character-gallery" aria-labelledby="character-gallery-title">
+        <div className="character-gallery__intro">
+          <h3 id="character-gallery-title">Character collection</h3>
+          <p>A few favorites from my image collection.</p>
+        </div>
+        <div className="character-gallery__grid">
+          {characterArt.map((item) => (
+            <figure className="character-gallery__item" key={item.name}>
+              <img src={item.image} alt={item.name} loading="lazy" decoding="async" />
+              <figcaption>{item.name}</figcaption>
+            </figure>
+          ))}
+        </div>
       </div>
     </Section>
   );
