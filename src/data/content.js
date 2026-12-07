@@ -37,7 +37,18 @@ export const skills = [
 ];
 
 export const projects = [
-    {
+  {
+    title: 'Next Chapter',
+    subtitle: 'Student Journey Management Platform',
+    status: 'In progress',
+    description:
+      'A connected workspace for schools serving Classes 1–12, bringing academic operations, whole-child support, and future-readiness together for administrators, teachers, students, and parents.',
+    image: 'images/next-chapter-dashboard.svg',
+    imageAlt: 'Concept dashboard showing a connected student journey across academics, wellbeing, and future readiness',
+    tech: ['Education', 'Student journeys', 'School operations', 'Whole-child support'],
+    links: [],
+  },
+  {
     title: 'Pāne&PDF',
     subtitle: 'Privacy-First PDF & Document Studio',
     description:
