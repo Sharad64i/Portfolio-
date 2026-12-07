@@ -9,7 +9,6 @@ export default function Navbar({ items, page, theme, onToggleTheme }) {
       <div className="container nav__inner">
         <a className="nav__brand" href="#about" aria-label="Sharad Krishna Singh, About">
           <span className="nav__monogram">SK</span>
-          <span>Sharad Krishna Singh</span>
         </a>
         <button
           type="button"
