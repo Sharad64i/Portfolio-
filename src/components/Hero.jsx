@@ -1,7 +1,7 @@
 export default function Hero({ profile, socials }) {
   const base = import.meta.env.BASE_URL;
   return (
-    <section id="about" className="hero">
+    <section id="about" className="hero hero--illustration">
       <div className="container hero__grid">
         <div className="hero__text">
           <p className="hero__eyebrow"><span /> ABOUT ME</p>
@@ -30,8 +30,8 @@ export default function Hero({ profile, socials }) {
         </div>
 
         <div className="hero__visual">
-          <div className="hero__image">
-            <img src={`${base}${profile.image}`} alt={profile.imageAlt} width="260" height="320" />
+          <div className="hero__image hero__image--illustration">
+            <img src={`${base}${profile.image}`} alt={profile.imageAlt} width="1465" height="1073" />
           </div>
           <p className="hero__image-note"><span>01</span> A little about my journey</p>
         </div>

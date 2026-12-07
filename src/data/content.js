@@ -3,8 +3,8 @@ export const profile = {
   role: 'Computer Science & Engineering · AI & ML',
   intro:
     'I’m a Computer Science & Engineering student specializing in AI & ML, with hands-on experience in full-stack development and AI evaluation. I’m currently building Growing Chapters, a platform designed to help schools support student growth at scale. I want to create practical products that solve real problems for thousands of learners and the organizations around them.',
-  image: 'images/profile.png',
-  imageAlt: 'Illustration of a lone figure looking out over the sea at sunset',
+  image: 'images/about-me-illustration.png',
+  imageAlt: 'Anime-style introduction illustration of Sharad with creative artwork and stationery',
   resume: 'resume.pdf',
 };
 
