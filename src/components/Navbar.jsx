@@ -1,12 +1,16 @@
 import { useState } from 'react';
 import ThemeToggle from './ThemeToggle.jsx';
 
-export default function Navbar({ items, theme, onToggleTheme }) {
+export default function Navbar({ items, page, theme, onToggleTheme }) {
   const [open, setOpen] = useState(false);
 
   return (
     <header className="nav">
       <div className="container nav__inner">
+        <a className="nav__brand" href="#/about" aria-label="Sharad Krishna Singh, About">
+          <span className="nav__monogram">SK</span>
+          <span>Sharad Krishna Singh</span>
+        </a>
         <button
           type="button"
           className="nav__menu"
@@ -21,7 +25,11 @@ export default function Navbar({ items, theme, onToggleTheme }) {
           <ul>
             {items.map((item) => (
               <li key={item.href}>
-                <a href={item.href} onClick={() => setOpen(false)}>
+                <a
+                  href={item.href}
+                  aria-current={page === item.page ? 'page' : undefined}
+                  onClick={() => setOpen(false)}
+                >
                   {item.label}
                 </a>
               </li>

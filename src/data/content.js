@@ -1,13 +1,11 @@
-// All website content lives here. Edit this file to update the site.
-
 export const profile = {
   name: 'Sharad Krishna Singh',
-  role: 'CS Student & Developer',
+  role: 'Computer Science & Engineering · AI & ML',
   intro:
     "I'm a Computer Science student exploring different branches of technology, building full-stack applications, and sharpening my problem-solving skills through DSA. I'm still figuring out what excites me most, trying new things, and turning every experience into my own journey of learning.",
-  image: 'images/profile.png', // replace the file in /public/images with your final photo
-  imageAlt: 'Sharad Krishna Singh',
-  resume: 'resume.pdf', // file lives in /public
+  image: 'images/profile.png',
+  imageAlt: 'Illustration of a lone figure looking out over the sea at sunset',
+  resume: 'resume.pdf',
 };
 
 export const socials = [
@@ -20,108 +18,162 @@ export const socials = [
 export const email = 'sharad64e@gmail.com';
 
 export const navItems = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Education', href: '#education' },
-  { label: 'Certifications', href: '#certifications' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '#/about', page: 'about' },
+  { label: 'Skills', href: '#/skills', page: 'skills' },
+  { label: 'Projects', href: '#/projects', page: 'projects' },
+  { label: 'Experience', href: '#/experience', page: 'experience' },
+  { label: 'Contact', href: '#/contact', page: 'contact' },
 ];
 
 export const skills = [
   {
     group: 'Languages',
-    items: ['C++', 'JavaScript'],
+    items: ['C++', 'Python', 'JavaScript', 'TypeScript', 'SQL'],
     images: [
       { src: 'images/character-collection/shinchan_studying.svg', alt: 'Character studying' },
-      { src: 'images/character-collection/blond_warrior_sunset.svg', alt: 'Warrior looking toward the sunset' },
-      { src: 'images/character-collection/ramen_shop_customer.svg', alt: 'Ramen shop visitor' },
+      { src: 'images/character-collection/blond_warrior_sunset.svg', alt: 'Warrior at sunset' },
     ],
   },
   {
-    group: 'Frameworks and libraries',
-    items: ['React.js', 'Next.js', 'Node.js', 'Express.js'],
+    group: 'AI & Generative AI',
+    items: ['LLMs', 'Prompt Engineering', 'RAG', 'LangChain', 'LangGraph', 'AI Agents', 'Tool Calling', 'Embeddings', 'Semantic Search'],
     images: [
-      { src: 'images/character-collection/illustrator_girl.svg', alt: 'Illustrator character' },
+      { src: 'images/character-collection/batman_silhouette.svg', alt: 'Batman silhouette' },
+      { src: 'images/character-collection/tom_gangster.svg', alt: 'Tom in a gangster outfit' },
+    ],
+  },
+  {
+    group: 'Vector Databases & Search',
+    items: ['ChromaDB', 'FAISS', 'Vector Search', 'Similarity Search'],
+    images: [
+      { src: 'images/character-collection/white_dog_with_flowers.svg', alt: 'White dog holding flowers' },
+    ],
+  },
+  {
+    group: 'Backend',
+    items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'JWT Authentication'],
+    images: [
       { src: 'images/character-collection/blond_cloaked_warrior.svg', alt: 'Cloaked warrior' },
-      { src: 'images/character-collection/snoopy_front.svg', alt: 'Snoopy portrait' },
+      { src: 'images/character-collection/tom_and_jerry.svg', alt: 'Tom and Jerry' },
     ],
   },
   {
     group: 'Databases',
-    items: ['MongoDB'],
+    items: ['MongoDB', 'PostgreSQL', 'Redis'],
     images: [
-      { src: 'images/character-collection/batman_silhouette.svg', alt: 'Batman silhouette' },
-      { src: 'images/character-collection/tom_and_jerry.svg', alt: 'Tom and Jerry' },
       { src: 'images/character-collection/snoopy_on_doghouse.svg', alt: 'Snoopy on a doghouse' },
     ],
   },
   {
-    group: 'Tools and platforms',
-    items: ['Git', 'GitHub', 'Postman', 'Linux', 'AWS EC2', 'AWS S3', 'Docker'],
+    group: 'Frontend',
+    items: ['React.js', 'Next.js', 'Tailwind CSS'],
+    images: [
+      { src: 'images/character-collection/illustrator_girl.svg', alt: 'Illustrator character' },
+      { src: 'images/character-collection/snoopy_front.svg', alt: 'Snoopy portrait' },
+    ],
+  },
+  {
+    group: 'Cloud & DevOps',
+    items: ['AWS', 'Docker', 'Git', 'GitHub', 'CI/CD'],
     images: [
       { src: 'images/character-collection/ice_bear_with_coffee.svg', alt: 'Ice Bear with coffee' },
-      { src: 'images/character-collection/tom_gangster.svg', alt: 'Tom in a gangster outfit' },
-      { src: 'images/character-collection/white_dog_with_flowers.svg', alt: 'White dog holding flowers' },
+      { src: 'images/character-collection/ramen_shop_customer.svg', alt: 'Ramen shop visitor' },
     ],
   },
 ];
 
 export const projects = [
   {
-    title: 'Next Chapter',
-    subtitle: 'Student Journey Management Platform',
+    title: 'Growing Chapter',
+    subtitle: 'Learning Journey & School Management Platform',
     status: 'In progress',
     description:
-      'A connected workspace for schools serving Classes 1–12, bringing academic operations, whole-child support, and future-readiness together for administrators, teachers, students, and parents.',
-    image: 'images/next-chapter-dashboard.svg',
-    imageAlt: 'Concept dashboard showing a connected student journey across academics, wellbeing, and future readiness',
-    tech: ['Education', 'Student journeys', 'School operations', 'Whole-child support'],
+      'An educational technology platform for Classes 1–12, designed to bridge traditional school administration and personalized student development. It brings academic operations, intelligent learning assistance, and student progress monitoring into one connected ecosystem.',
+    image: 'images/growing-chapter-dashboard.svg',
+    imageAlt: 'Concept dashboard connecting learning, wellbeing, and student progress',
+    focus: ['Education', 'Personalized learning', 'Academic operations', 'Student development'],
+    features: [
+      {
+        title: 'Personalized Learning & Preparation',
+        description: 'Students set academic goals and receive AI-generated preparation roadmaps that break long-term objectives into daily tasks.',
+        impact: 'Makes preparation structured, measurable, and accountable.',
+      },
+      {
+        title: 'AI-Powered Student Companion',
+        description: 'An interactive AI assistant supports academic questions, personalized guidance, and everyday learning.',
+        impact: 'Makes academic assistance more accessible beyond classroom hours.',
+      },
+      {
+        title: 'Centralized Academic Management',
+        description: 'Teachers and students share study materials, assignments, exams, marks, and academic records in one workspace.',
+        impact: 'Reduces fragmented workflows and improves access to information.',
+      },
+      {
+        title: 'Digital Assessment & Evaluation',
+        description: 'Digital answer-sheet submission, scanning, and evaluation workflows keep teachers in the loop.',
+        impact: 'Streamlines assessment management and feedback delivery.',
+      },
+      {
+        title: 'Student Performance Intelligence',
+        description: 'Progress tracking highlights subject-wise learning gaps and generates performance insights.',
+        impact: 'Helps students and educators make informed academic decisions.',
+      },
+      {
+        title: 'Student Well-being',
+        description: 'Self-assessment and well-being monitoring add another view of each student’s development.',
+        impact: 'Extends student support beyond academic performance alone.',
+      },
+    ],
+    goal: 'Create an ecosystem where schools manage more efficiently and students receive the guidance, structure, and support needed to grow.',
     links: [],
   },
   {
     title: 'Pāne&PDF',
     subtitle: 'Privacy-First PDF & Document Studio',
     description:
-      'Browser-based tools for creating documents and working with PDFs, including merge, split, page organization, annotations, and PDF export. Files are processed locally in the browser; text edits use overlays.',
-    tech: ['React', 'Vite', 'PDF.js', 'pdf-lib', 'IndexedDB'],
+      'A browser-based PDF toolkit for merging, splitting, organizing, annotating, compressing, and converting documents. Files stay on the device, with background processing to keep editing responsive.',
+    tech: ['React', 'Vite', 'PDF.js', 'pdf-lib', 'Web Workers', 'IndexedDB'],
     links: [
       { label: 'Live app', href: 'https://pane-and-pdf.vercel.app/' },
       { label: 'GitHub', href: 'https://github.com/Sharad64i/Pane-and-pdf' },
-      { label: 'Studio changes', href: 'https://github.com/Sharad64i/Pane-and-pdf/tree/codex/document-studio-pdf-selection-2026-11-20' },
     ],
   },
-
-
-
 ];
-
-
 
 export const experience = [
   {
-    role: 'Full Stack Web Developer',
+    role: 'Full Stack Web Developer Intern',
     company: 'Big Berry Pharma Pvt. Ltd.',
     period: 'May 2026 – June 2026',
     location: 'Remote',
     points: [
-      'Developed inventory-management features for medicine stock tracking.',
-      'Built chatbot functionality for product information and company services.',
-      'Developed the company website.',
+      'Built medicine inventory workflows that streamlined stock operations and routine processes.',
+      'Developed an AI-powered chatbot for medicine information and company services.',
+      'Built Node.js and Express APIs with MongoDB, and connected Next.js product listings to those services.',
     ],
-    tech: ['Next.js', 'Node.js', 'Express.js', 'Git'],
+    tech: ['Next.js', 'Node.js', 'Express.js', 'MongoDB'],
+  },
+  {
+    role: 'Freelance AI Trainer & Evaluator',
+    company: 'Outlier · UserTesting',
+    period: '2024 – 2025',
+    location: 'Remote',
+    points: [
+      'Created, recorded, and refined 1,000+ prompts for Grok AI; corrected transcripts and assessed audio quality.',
+      'Senior-reviewed 500+ AI responses across accuracy, instruction following, coherence, safety, and quality; averaged 4.6/5.',
+      'Reviewed 5,000+ annotation tasks and ran task-based usability tests of web and mobile apps.',
+    ],
+    tech: ['Prompt Engineering', 'LLM Evaluation', 'Data Annotation', 'Usability Testing'],
   },
 ];
 
 export const education = [
   {
     school: 'KIET Group of Institutions',
-    detail: 'B.Tech in Computer Science and Engineering (AI & ML) | CGPA 8.11/10',
+    detail: 'B.Tech in Computer Science & Engineering (AI & ML) · CGPA 8.11/10',
     period: 'Sep 2024 – Jun 2028',
   },
-  { school: 'Lucknow Public School', detail: 'Intermediate | 80%', period: '2023' },
-  { school: 'Lucknow Public School', detail: 'High School (Class 10) | 94%', period: '2021' },
+  { school: 'Lucknow Public School', detail: 'Intermediate (Class 12) · 80%', period: '2023' },
 ];
 
 export const certifications = [

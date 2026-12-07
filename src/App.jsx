@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import Skills from './components/Skills.jsx';
@@ -22,21 +23,44 @@ import {
 
 export default function App() {
   const { theme, toggle } = useTheme();
+  const getPage = () => {
+    const page = window.location.hash.replace(/^#\/?/, '').split('/')[0];
+    return navItems.some((item) => item.page === page) ? page : 'about';
+  };
+  const [page, setPage] = useState(getPage);
+
+  useEffect(() => {
+    const updatePage = () => {
+      if (window.location.hash.startsWith('#/')) setPage(getPage());
+    };
+    window.addEventListener('hashchange', updatePage);
+    return () => window.removeEventListener('hashchange', updatePage);
+  }, []);
+
+  useEffect(() => {
+    const titles = { about: 'About', skills: 'Skills', projects: 'Projects', experience: 'Experience', contact: 'Contact' };
+    document.title = `${titles[page]} — ${profile.name}`;
+    window.scrollTo(0, 0);
+  }, [page]);
 
   return (
     <>
-      <a className="skip-link" href="#skills">
+      <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <Navbar items={navItems} theme={theme} onToggleTheme={toggle} />
-      <main>
-        <Hero profile={profile} socials={socials} />
-        <Skills skills={skills} />
-        <Projects projects={projects} />
-        <Experience experience={experience} />
-        <Education education={education} />
-        <Certifications certifications={certifications} />
-        <Contact email={email} socials={socials} />
+      <Navbar items={navItems} page={page} theme={theme} onToggleTheme={toggle} />
+      <main id="main-content" className={`page page--${page}`} key={page}>
+        {page === 'about' && <Hero profile={profile} socials={socials} />}
+        {page === 'skills' && <Skills skills={skills} />}
+        {page === 'projects' && <Projects projects={projects} />}
+        {page === 'experience' && (
+          <>
+            <Experience experience={experience} />
+            <Education education={education} />
+            <Certifications certifications={certifications} />
+          </>
+        )}
+        {page === 'contact' && <Contact email={email} socials={socials} />}
       </main>
       <Footer name={profile.name} socials={socials} email={email} />
     </>

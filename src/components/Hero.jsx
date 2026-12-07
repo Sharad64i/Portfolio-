@@ -4,12 +4,13 @@ export default function Hero({ profile, socials }) {
     <section id="about" className="hero">
       <div className="container hero__grid">
         <div className="hero__text">
+          <p className="hero__eyebrow"><span /> ABOUT ME</p>
           <h1 className="hero__name">{profile.name}</h1>
           <p className="hero__role">{profile.role}</p>
           <p className="hero__intro">{profile.intro}</p>
 
           <div className="hero__actions">
-            <a className="btn btn--primary" href="#projects">
+            <a className="btn btn--primary" href="#/projects">
               View Projects
             </a>
             <a className="btn" href={`${base}${profile.resume}`} download>
@@ -28,8 +29,11 @@ export default function Hero({ profile, socials }) {
           </ul>
         </div>
 
-        <div className="hero__image">
-          <img src={`${base}${profile.image}`} alt={profile.imageAlt} width="290" height="290" />
+        <div className="hero__visual">
+          <div className="hero__image">
+            <img src={`${base}${profile.image}`} alt={profile.imageAlt} width="260" height="320" />
+          </div>
+          <p className="hero__image-note"><span>01</span> A little about my journey</p>
         </div>
       </div>
     </section>

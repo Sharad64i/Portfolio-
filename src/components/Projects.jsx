@@ -26,12 +26,28 @@ export default function Projects({ projects }) {
                 )}
               </header>
               <p className="project__desc">{p.description}</p>
-              <TagList items={p.tech} />
+              <TagList items={p.focus || p.tech} />
             </div>
             {p.image && (
               <figure className="project__visual">
                 <img src={p.image} alt={p.imageAlt} loading="lazy" />
               </figure>
+            )}
+            {p.features && (
+              <div className="project__details">
+                <h4 className="project__details-title">What we’re building & why it matters</h4>
+                <div className="project__features">
+                  {p.features.map((feature, index) => (
+                    <article className="project-feature" key={feature.title}>
+                      <p className="project-feature__number">{String(index + 1).padStart(2, '0')}</p>
+                      <h5>{feature.title}</h5>
+                      <p className="project-feature__description">{feature.description}</p>
+                      <p className="project-feature__impact"><strong>Impact</strong> {feature.impact}</p>
+                    </article>
+                  ))}
+                </div>
+                <p className="project-goal"><strong>Our goal</strong>{p.goal}</p>
+              </div>
             )}
           </article>
         ))}
