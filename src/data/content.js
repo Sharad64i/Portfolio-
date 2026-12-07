@@ -55,6 +55,7 @@ export const projects = [
       'Browser-based tools for creating documents and working with PDFs, including merge, split, page organization, annotations, and PDF export. Files are processed locally in the browser; text edits use overlays.',
     tech: ['React', 'Vite', 'PDF.js', 'pdf-lib', 'IndexedDB'],
     links: [
+      { label: 'Live app', href: 'https://pane-and-pdf.vercel.app/' },
       { label: 'GitHub', href: 'https://github.com/Sharad64i/Pane-and-pdf' },
       { label: 'Studio changes', href: 'https://github.com/Sharad64i/Pane-and-pdf/tree/codex/document-studio-pdf-selection-2026-11-20' },
     ],
@@ -84,6 +85,21 @@ export const projects = [
     tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Socket.IO'],
     links: [{ label: 'GitHub', href: 'https://github.com/Sharad64i/Owls-Larks-' }],
   },
+];
+
+export const characterArt = [
+  { name: 'Batman silhouette', image: 'images/character-collection/batman_silhouette.svg' },
+  { name: 'Blond cloaked warrior', image: 'images/character-collection/blond_cloaked_warrior.svg' },
+  { name: 'Blond warrior at sunset', image: 'images/character-collection/blond_warrior_sunset.svg' },
+  { name: 'Ice bear with coffee', image: 'images/character-collection/ice_bear_with_coffee.svg' },
+  { name: 'Illustrator girl', image: 'images/character-collection/illustrator_girl.svg' },
+  { name: 'Ramen shop customer', image: 'images/character-collection/ramen_shop_customer.svg' },
+  { name: 'Shinchan studying', image: 'images/character-collection/shinchan_studying.svg' },
+  { name: 'Snoopy front view', image: 'images/character-collection/snoopy_front.svg' },
+  { name: 'Snoopy on a doghouse', image: 'images/character-collection/snoopy_on_doghouse.svg' },
+  { name: 'Tom and Jerry', image: 'images/character-collection/tom_and_jerry.svg' },
+  { name: 'Tom in a gangster outfit', image: 'images/character-collection/tom_gangster.svg' },
+  { name: 'White dog with flowers', image: 'images/character-collection/white_dog_with_flowers.svg' },
 ];
 
 export const experience = [
