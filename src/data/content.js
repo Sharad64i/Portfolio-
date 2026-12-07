@@ -92,31 +92,9 @@ export const projects = [
       { label: 'Studio changes', href: 'https://github.com/Sharad64i/Pane-and-pdf/tree/codex/document-studio-pdf-selection-2026-11-20' },
     ],
   },
-  {
-    title: 'Bigram Book',
-    subtitle: 'Word-Level Language Model',
-    description:
-      'A Python word-level tokenizer and bigram next-token model trained on a book, with prompt-based text generation.',
-    tech: ['Python', 'NLP', 'Bigram model'],
-    links: [{ label: 'GitHub', href: 'https://github.com/Sharad64i/bigram-book' }],
-  },
-  {
-    title: 'DropVault',
-    subtitle: 'Secure File Sharing Platform',
-    description:
-      'Full-stack file-sharing application with JWT authentication, private cloud storage, expiring share links, download limits, password protection, link revocation, ownership-based authorization, and short-lived download URLs.',
-    tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'AWS S3'],
-    links: [{ label: 'GitHub', href: 'https://github.com/Sharad64i/DropVault-Secure-File-Sharing-Platform' }],
-  },
-  {
-    title: 'Owls-Larks',
-    subtitle: 'Real-Time Collaborative Study Platform',
-    status: 'In progress',
-    description:
-      'Collaborative study application with virtual rooms, synchronized Pomodoro sessions, real-time participant presence, study-goal tracking, and productivity analytics.',
-    tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Socket.IO'],
-    links: [{ label: 'GitHub', href: 'https://github.com/Sharad64i/Owls-Larks-' }],
-  },
+
+
+
 ];
 
 
