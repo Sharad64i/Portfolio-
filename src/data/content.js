@@ -30,10 +30,42 @@ export const navItems = [
 ];
 
 export const skills = [
-  { group: 'Languages', items: ['C++', 'JavaScript'] },
-  { group: 'Frameworks and libraries', items: ['React.js', 'Next.js', 'Node.js', 'Express.js'] },
-  { group: 'Databases', items: ['MongoDB'] },
-  { group: 'Tools and platforms', items: ['Git', 'GitHub', 'Postman', 'Linux', 'AWS EC2', 'AWS S3', 'Docker'] },
+  {
+    group: 'Languages',
+    items: ['C++', 'JavaScript'],
+    images: [
+      { src: 'images/character-collection/shinchan_studying.svg', alt: 'Character studying' },
+      { src: 'images/character-collection/blond_warrior_sunset.svg', alt: 'Warrior looking toward the sunset' },
+      { src: 'images/character-collection/ramen_shop_customer.svg', alt: 'Ramen shop visitor' },
+    ],
+  },
+  {
+    group: 'Frameworks and libraries',
+    items: ['React.js', 'Next.js', 'Node.js', 'Express.js'],
+    images: [
+      { src: 'images/character-collection/illustrator_girl.svg', alt: 'Illustrator character' },
+      { src: 'images/character-collection/blond_cloaked_warrior.svg', alt: 'Cloaked warrior' },
+      { src: 'images/character-collection/snoopy_front.svg', alt: 'Snoopy portrait' },
+    ],
+  },
+  {
+    group: 'Databases',
+    items: ['MongoDB'],
+    images: [
+      { src: 'images/character-collection/batman_silhouette.svg', alt: 'Batman silhouette' },
+      { src: 'images/character-collection/tom_and_jerry.svg', alt: 'Tom and Jerry' },
+      { src: 'images/character-collection/snoopy_on_doghouse.svg', alt: 'Snoopy on a doghouse' },
+    ],
+  },
+  {
+    group: 'Tools and platforms',
+    items: ['Git', 'GitHub', 'Postman', 'Linux', 'AWS EC2', 'AWS S3', 'Docker'],
+    images: [
+      { src: 'images/character-collection/ice_bear_with_coffee.svg', alt: 'Ice Bear with coffee' },
+      { src: 'images/character-collection/tom_gangster.svg', alt: 'Tom in a gangster outfit' },
+      { src: 'images/character-collection/white_dog_with_flowers.svg', alt: 'White dog holding flowers' },
+    ],
+  },
 ];
 
 export const projects = [
@@ -87,20 +119,7 @@ export const projects = [
   },
 ];
 
-export const characterArt = [
-  { name: 'Batman silhouette', image: 'images/character-collection/batman_silhouette.svg' },
-  { name: 'Blond cloaked warrior', image: 'images/character-collection/blond_cloaked_warrior.svg' },
-  { name: 'Blond warrior at sunset', image: 'images/character-collection/blond_warrior_sunset.svg' },
-  { name: 'Ice bear with coffee', image: 'images/character-collection/ice_bear_with_coffee.svg' },
-  { name: 'Illustrator girl', image: 'images/character-collection/illustrator_girl.svg' },
-  { name: 'Ramen shop customer', image: 'images/character-collection/ramen_shop_customer.svg' },
-  { name: 'Shinchan studying', image: 'images/character-collection/shinchan_studying.svg' },
-  { name: 'Snoopy front view', image: 'images/character-collection/snoopy_front.svg' },
-  { name: 'Snoopy on a doghouse', image: 'images/character-collection/snoopy_on_doghouse.svg' },
-  { name: 'Tom and Jerry', image: 'images/character-collection/tom_and_jerry.svg' },
-  { name: 'Tom in a gangster outfit', image: 'images/character-collection/tom_gangster.svg' },
-  { name: 'White dog with flowers', image: 'images/character-collection/white_dog_with_flowers.svg' },
-];
+
 
 export const experience = [
   {
