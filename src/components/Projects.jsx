@@ -1,58 +1,90 @@
+import { Fragment } from 'react';
 import Section from './Section.jsx';
 import TagList from './TagList.jsx';
 
 export default function Projects({ projects }) {
   return (
     <Section id="projects" title="Projects">
-      <div className="stack">
-        {projects.map((p) => (
-          <article className={`project${p.image ? ' project--featured' : ''}`} key={p.title}>
-            <div className="project__content">
-              <header className="project__head">
-                <h3>
-                  {p.title} <span className="muted">— {p.subtitle}</span>
-                  {p.status && <span className="badge">{p.status}</span>}
-                </h3>
-                {p.links.length > 0 && (
-                  <ul className="project__links">
-                    {p.links.map((l) => (
-                      <li key={l.label}>
-                        <a className={l.label === 'Live app' ? 'project__link--primary' : undefined} href={l.href} target="_blank" rel="noopener noreferrer">
-                          {l.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </header>
-              <p className="project__desc">{p.description}</p>
-              <TagList items={p.focus || p.tech} />
-            </div>
-            {p.image && (
-              <figure className="project__visual">
-                <img src={p.image} alt={p.imageAlt} loading="lazy" />
-              </figure>
-            )}
-            {p.features && (
-              <div className="project__details">
-                <h4 className="project__details-title">What we’re building & why it matters</h4>
-                <div className="project__features">
-                  {p.features.map((feature, index) => (
-                    <article className="project-feature" key={feature.title}>
-                      <p className="project-feature__number">{String(index + 1).padStart(2, '0')}</p>
-                      <h5>{feature.title}</h5>
-                      <p className="project-feature__description">{feature.description}</p>
-                      <p className="project-feature__impact"><strong>Impact</strong> {feature.impact}</p>
-                    </article>
-                  ))}
-                </div>
-                <p className="project-goal"><strong>Our goal</strong>{p.goal}</p>
-              </div>
-            )}
-          </article>
-        ))}
+      <div className="project-table-wrap">
+        <table className="project-table">
+          <caption className="visually-hidden">Project summaries, details, and links</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project</th>
+              <th scope="col">Overview</th>
+              <th scope="col">Links</th>
+            </tr>
+          </thead>
+          {projects.map((project) => (
+            <tbody key={project.title}>
+              <tr className="project-table__summary">
+                <th scope="row" className="project-table__identity">
+                  {project.image && (
+                    <figure className="project-table__visual">
+                      <img src={project.image} alt={project.imageAlt} loading="lazy" />
+                    </figure>
+                  )}
+                  <h3>{project.title}</h3>
+                  <p>{project.subtitle}</p>
+                  {project.status && <span className="badge">{project.status}</span>}
+                </th>
+                <td data-label="Overview">
+                  <p className="project__desc">{project.description}</p>
+                  <TagList items={project.focus || project.tech} />
+                </td>
+                <td data-label="Links">
+                  {project.links.length > 0 ? (
+                    <ul className="project__links">
+                      {project.links.map((link) => (
+                        <li key={link.label}>
+                          <a
+                            className={link.label === 'Live app' ? 'project__link--primary' : undefined}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {link.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <span className="muted small">In development</span>
+                  )}
+                </td>
+              </tr>
+              {project.features && (
+                <tr className="project-table__details">
+                  <td colSpan="3">
+                    <h4>What we’re building &amp; why it matters</h4>
+                    <table className="feature-table">
+                      <thead>
+                        <tr>
+                          <th scope="col">#</th>
+                          <th scope="col">Focus area</th>
+                          <th scope="col">What it does</th>
+                          <th scope="col">Impact</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {project.features.map((feature, index) => (
+                          <tr key={feature.title}>
+                            <td className="feature-table__number">{String(index + 1).padStart(2, '0')}</td>
+                            <th scope="row">{feature.title}</th>
+                            <td data-label="What it does">{feature.description}</td>
+                            <td data-label="Impact">{feature.impact}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                    <p className="project-goal"><strong>Our goal</strong>{project.goal}</p>
+                  </td>
+                </tr>
+              )}
+            </tbody>
+          ))}
+        </table>
       </div>
-
     </Section>
   );
 }

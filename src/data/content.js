@@ -2,7 +2,7 @@ export const profile = {
   name: 'Sharad Krishna Singh',
   role: 'Computer Science & Engineering · AI & ML',
   intro:
-    "I'm a Computer Science student exploring different branches of technology, building full-stack applications, and sharpening my problem-solving skills through DSA. I'm still figuring out what excites me most, trying new things, and turning every experience into my own journey of learning.",
+    'I’m a Computer Science & Engineering student specializing in AI & ML, with hands-on experience in full-stack development and AI evaluation. I’m currently building Growing Chapter, a platform designed to help schools support student growth at scale. I want to create practical products that solve real problems for thousands of learners and the organizations around them.',
   image: 'images/profile.png',
   imageAlt: 'Illustration of a lone figure looking out over the sea at sunset',
   resume: 'resume.pdf',
@@ -131,7 +131,7 @@ export const projects = [
     title: 'Pāne&PDF',
     subtitle: 'Privacy-First PDF & Document Studio',
     description:
-      'A browser-based PDF toolkit for merging, splitting, organizing, annotating, compressing, and converting documents. Files stay on the device, with background processing to keep editing responsive.',
+      'A privacy-first browser studio for creating blank documents and merging, splitting, reordering, annotating, compressing, or converting files. It can turn images into PDFs and export PDF pages as images while keeping files on your device. Background processing helps the editor stay responsive.',
     tech: ['React', 'Vite', 'PDF.js', 'pdf-lib', 'Web Workers', 'IndexedDB'],
     links: [
       { label: 'Live app', href: 'https://pane-and-pdf.vercel.app/' },
