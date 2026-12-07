@@ -3,15 +3,15 @@
 [data-theme='dark'] {
   color-scheme: dark;
   --bg: #0a0d14;
-  --text: #e9ecf2;
-  --muted: #8a93a6;
-  --line: #1c2230;
-  --panel: #0e1219;
-  --border: #29303f;
-  --faint: #5c6579;
-  --btn-bg: #edeff4;
+  --text: #f4f5f7;
+  --muted: #b6bdc9;
+  --line: #252a34;
+  --panel: #10141b;
+  --border: #333a46;
+  --faint: #929ba9;
+  --btn-bg: #f4f5f7;
   --btn-text: #0a0d14;
-  --accent: #2fc6a6;
+  --accent: #f4f5f7;
 }
 
 [data-theme='light'] {
@@ -25,11 +25,12 @@
   --faint: #9aa2ae;
   --btn-bg: #14171c;
   --btn-text: #f7f8fa;
-  --accent: #14856f;
+  --accent: #20252e;
 }
 
 :root {
-  --font: 'IBM Plex Mono', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font: Inter, 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --mono: 'IBM Plex Mono', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --maxw: 900px;
   --radius: 6px;
 }

@@ -1,5 +1,4 @@
 import Section from './Section.jsx';
-import TagList from './TagList.jsx';
 
 export default function Skills({ skills }) {
   return (
@@ -18,7 +17,7 @@ export default function Skills({ skills }) {
               <tr key={skill.group}>
                 <th scope="row">{skill.group}</th>
                 <td>
-                  <TagList items={skill.items} />
+                  <p className="skill-table__items">{skill.items.join(' · ')}</p>
                 </td>
                 <td>
                   <div className="skill-table__art" aria-label={`Artwork for ${skill.group}`}>

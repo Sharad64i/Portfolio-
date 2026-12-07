@@ -15,6 +15,7 @@ html {
   }
   * {
     transition: none !important;
+    animation: none !important;
   }
 }
 
@@ -23,8 +24,8 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
-  font-size: 0.875rem;
-  line-height: 1.8;
+  font-size: 1rem;
+  line-height: 1.7;
 }
 
 h1,
@@ -83,5 +84,5 @@ img {
   color: var(--muted);
 }
 .small {
-  font-size: 0.8rem;
+  font-size: 0.875rem;
 }
