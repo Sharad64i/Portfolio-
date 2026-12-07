@@ -11,10 +11,10 @@ export default function Contact({ email, socials, resume }) {
       <div className="container contact-page__layout">
         <div className="contact-page__copy">
           <a className="contact-page__cta" href={`mailto:${email}`}>
-            <span aria-hidden="true">✉</span> Get in Touch
+            <span aria-hidden="true">✉</span> get in touch
           </a>
-          <h1>Contact<span className="contact-page__spark" aria-hidden="true">✳</span></h1>
-          <p className="contact-page__intro">Reach me by email or find me across my profiles.</p>
+          <h1>let's connect.</h1>
+          <p className="contact-page__intro">reach me by email or find me across my profiles.</p>
 
           <div className="contact-card">
             <table className="contact-table">
@@ -47,10 +47,10 @@ export default function Contact({ email, socials, resume }) {
 
         <figure className="contact-page__visual">
           <img
-            src={`${import.meta.env.BASE_URL}images/contact-chase-scene.png`}
-            alt="Anime-style illustration of friends chasing Sharad as he carries a laptop"
+            src={`${import.meta.env.BASE_URL}images/sharad_networking_contact.svg`}
+            alt="Anime-style illustration of Sharad running with a laptop as friends follow with a contact sign"
             width="1756"
-            height="896"
+            height="895"
             loading="lazy"
           />
         </figure>
