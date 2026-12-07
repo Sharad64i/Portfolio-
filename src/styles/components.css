@@ -183,20 +183,35 @@
 }
 
 
-.character-gallery { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--line); }
-.character-gallery__intro { margin-bottom: 18px; }
-.character-gallery__intro h3 { font-size: 1rem; font-weight: 600; }
-.character-gallery__intro p { margin-top: 3px; color: var(--muted); font-size: 0.8rem; }
-.character-gallery__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.character-gallery__item {
-  overflow: hidden;
-  margin: 0;
+/* Skill cards keep a small image collage beside each group. */
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.skill-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 98px;
+  align-items: center;
+  gap: 14px;
+  min-height: 142px;
+  padding: 16px;
   border: 1px solid var(--border);
-  border-radius: 7px;
+  border-radius: 8px;
   background: var(--panel);
 }
-.character-gallery__item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.character-gallery__item figcaption { padding: 7px 9px; color: var(--muted); font-size: 0.68rem; line-height: 1.4; }
+.skill-card__content { min-width: 0; }
+.skill-card__content h3 { margin-bottom: 10px; font-size: 0.875rem; font-weight: 600; }
+.skill-card__art {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 44px;
+  gap: 5px;
+}
+.skill-card__art img {
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  object-fit: cover;
+}
+.skill-card__art img:first-child { grid-row: span 2; }
 
 /* ---------- Experience / Education / Certifications ---------- */
 .split { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
@@ -226,7 +241,7 @@
   .hero__grid { grid-template-columns: 1fr; gap: 36px; }
   .hero__image { order: -1; width: 200px; height: 200px; }
   .project--featured { grid-template-columns: minmax(0, 1fr) minmax(160px, 29%); gap: 20px; }
-  .character-gallery__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
 }
 @media (max-width: 760px) {
   .nav__inner { justify-content: space-between; }
@@ -253,7 +268,7 @@
   .rows__row--link dt { grid-column: 1 / -1; }
   .project__head { flex-direction: column; gap: 2px; }
   .project--featured { grid-template-columns: 1fr; gap: 18px; }
-  .character-gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .skills-grid { grid-template-columns: 1fr; }
   .project__visual { width: min(100%, 360px); }
   .split { flex-direction: column; gap: 0; }
   .split > p:last-child { text-align: left; }
