@@ -93,6 +93,8 @@ export const projects = [
       'An educational technology platform for Classes 1–12, designed to bridge traditional school administration and personalized student development. It brings academic operations, intelligent learning assistance, and student progress monitoring into one connected ecosystem.',
     image: 'images/growing-chapter-dashboard.svg',
     imageAlt: 'Concept dashboard connecting learning, wellbeing, and student progress',
+    previewImage: 'images/growing-chapters-wellbeing.png',
+    previewAlt: 'Growing Chapters illustration for student well-being',
     focus: ['Education', 'Personalized learning', 'Academic operations', 'Student development'],
     features: [
       {

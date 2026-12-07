@@ -7,7 +7,7 @@ export default function Projects({ projects }) {
         {projects.map((project) => (
           <a className="project-card" href={`#/projects/${project.slug}`} key={project.slug}>
             <figure className="project-card__visual">
-              <img src={project.image} alt={project.imageAlt} loading="lazy" />
+              <img src={project.previewImage || project.image} alt={project.previewAlt || project.imageAlt} loading="lazy" />
               {project.status && <span className="project-card__status">{project.status}</span>}
             </figure>
             <div className="project-card__body">
