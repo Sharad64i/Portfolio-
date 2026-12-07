@@ -171,12 +171,13 @@ export const experience = [
     tech: ['Next.js', 'Node.js', 'Express.js', 'MongoDB'],
   },
   {
-    role: 'Freelance AI Trainer & Evaluator',
+    role: 'AI Coding Quality Reviewer',
     company: 'Outlier · UserTesting',
     period: '2024 – 2025',
     location: 'Remote',
     points: [
       'Created, recorded, and refined 1,000+ prompts for Grok AI; corrected transcripts and assessed audio quality.',
+      'Checked and refined code outputs in Outlier AI coding evaluation projects.',
       'Senior-reviewed 500+ AI responses across accuracy, instruction following, coherence, safety, and quality; averaged 4.6/5.',
       'Reviewed 5,000+ annotation tasks and ran task-based usability tests of web and mobile apps.',
     ],
