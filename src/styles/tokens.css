@@ -2,7 +2,7 @@
 :root,
 [data-theme='dark'] {
   color-scheme: dark;
-  --bg: #0a0d14;
+  --bg: #000000;
   --text: #f4f5f7;
   --muted: #b6bdc9;
   --line: #252a34;
@@ -10,7 +10,7 @@
   --border: #333a46;
   --faint: #929ba9;
   --btn-bg: #f4f5f7;
-  --btn-text: #0a0d14;
+  --btn-text: #000000;
   --accent: #f4f5f7;
 }
 

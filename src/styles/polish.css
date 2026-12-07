@@ -140,23 +140,22 @@ section[id] { scroll-margin-top: 88px; }
   .project-card, .project-card__visual img, .project-card__link span, .activity-panel__snapshot { transition: none; }
 }
 
-/* Contact is a lighter final page inspired by the supplied reference. */
+/* Contact stays on the black portfolio canvas, with a light contact card. */
 .page--contact, .contact-page__section, .nav--contact, .footer--contact {
-  --bg: #e9f7ff;
-  --text: #10235f;
-  --muted: #344575;
-  --line: #c4d0e7;
-  --panel: rgb(255 255 255 / 0.9);
-  --border: #34358f;
-  --faint: #65749b;
-  --accent: #5a2aff;
-  --btn-bg: #5a2aff;
-  --btn-text: #fff;
+  --bg: #000000;
+  --text: #f4f5f7;
+  --muted: #b6bdc9;
+  --line: #252a34;
+  --panel: #ffffff;
+  --border: #333a46;
+  --faint: #929ba9;
+  --accent: #f4f5f7;
+  --btn-bg: #f4f5f7;
+  --btn-text: #000000;
   --maxw: 1460px;
 }
-.page--contact, .contact-page__section { background: linear-gradient(145deg, #dff4ff 0%, #f6faff 54%, #fffaf5 100%); }
-.nav--contact { background: #e8f6ff; }
-.footer--contact { background: linear-gradient(145deg, #fffaf5, #f0f8ff); }
+.page--contact, .contact-page__section { background: #000000; }
+.nav--contact, .footer--contact { background: #000000; }
 .nav--contact .nav__brand, .nav--contact .nav__links a, .footer--contact .footer__links a { color: var(--text); }
 .nav--contact .nav__links a[aria-current='page'] { color: var(--accent); }
 .contact-page__section { display: flex; align-items: center; min-height: min(740px, calc(100svh - 140px)); padding: 26px 0 38px; }
@@ -167,7 +166,7 @@ section[id] { scroll-margin-top: 88px; }
 .contact-page__copy h1 { position: relative; display: inline-block; margin: 25px 0 12px; color: var(--text); font-size: clamp(3.15rem, 6vw, 4.8rem); line-height: 1.05; letter-spacing: -0.045em; }
 .contact-page__spark { position: absolute; top: 0; right: -31px; color: #a13df2; font-size: 0.45em; }
 .contact-page__intro { margin-bottom: 27px; color: var(--muted); font-size: 1.08rem; }
-.contact-card { overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--panel); box-shadow: 0 10px 24px rgb(23 42 98 / 0.08); }
+.contact-card { --text: #10131a; --muted: #47505e; --line: #dfe3e9; --border: #d5dbe2; --panel: #ffffff; --accent: #5a2aff; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--panel); box-shadow: 0 10px 24px rgb(0 0 0 / 0.25); }
 .contact-card__row { display: grid; grid-template-columns: 112px minmax(0, 1fr) 34px; align-items: center; gap: 10px; min-height: 66px; padding: 11px 14px; }
 .contact-card__row + .contact-card__row { border-top: 1px solid var(--line); }
 .contact-card__row dt { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 0.95rem; font-weight: 600; }

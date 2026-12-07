@@ -172,7 +172,7 @@ export const experience = [
   },
   {
     role: 'AI Coding Quality Reviewer',
-    company: 'Outlier · UserTesting',
+    company: 'Outlier',
     period: '2024 – 2025',
     location: 'Remote',
     points: [
