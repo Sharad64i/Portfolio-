@@ -17,16 +17,6 @@ export const socials = [
 
 export const email = 'sharad64e@gmail.com';
 
-export const githubActivity = {
-  contributions: 268,
-  image: 'images/github-activity-snapshot.png',
-  recent: [
-    { action: 'Active in', repository: 'Growing-Chapters' },
-    { action: 'Pushed to', repository: 'dotfiles', branch: 'main', note: '2 updates' },
-  ],
-  writing: 'Coming soon.',
-};
-
 export const navItems = [
   { label: 'About', href: '#/about', page: 'about' },
   { label: 'Skills', href: '#/skills', page: 'skills' },

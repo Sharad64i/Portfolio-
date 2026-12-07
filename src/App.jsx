@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
-import GitHubActivity from './components/GitHubActivity.jsx';
 import Skills from './components/Skills.jsx';
 import Projects from './components/Projects.jsx';
 import ProjectDetail from './components/ProjectDetail.jsx';
@@ -18,7 +17,6 @@ import {
   navItems,
   skills,
   projects,
-  githubActivity,
   experience,
   education,
   certifications,
@@ -58,7 +56,6 @@ export default function App() {
         {route.page === 'about' && (
           <>
             <Hero profile={profile} socials={socials} />
-            <GitHubActivity activity={githubActivity} profileUrl={socials[0].href} />
           </>
         )}
         {route.page === 'skills' && <Skills skills={skills} />}
