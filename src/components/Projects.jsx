@@ -6,24 +6,33 @@ export default function Projects({ projects }) {
     <Section id="projects" title="Projects">
       <div className="stack">
         {projects.map((p) => (
-          <article className="project" key={p.title}>
-            <header className="project__head">
-              <h3>
-                {p.title} <span className="muted">— {p.subtitle}</span>
-                {p.status && <span className="badge">{p.status}</span>}
-              </h3>
-              <ul className="project__links">
-                {p.links.map((l) => (
-                  <li key={l.label}>
-                    <a href={l.href} target="_blank" rel="noopener noreferrer">
-                      {l.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </header>
-            <p className="project__desc">{p.description}</p>
-            <TagList items={p.tech} />
+          <article className={`project${p.image ? ' project--featured' : ''}`} key={p.title}>
+            <div className="project__content">
+              <header className="project__head">
+                <h3>
+                  {p.title} <span className="muted">— {p.subtitle}</span>
+                  {p.status && <span className="badge">{p.status}</span>}
+                </h3>
+                {p.links.length > 0 && (
+                  <ul className="project__links">
+                    {p.links.map((l) => (
+                      <li key={l.label}>
+                        <a href={l.href} target="_blank" rel="noopener noreferrer">
+                          {l.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </header>
+              <p className="project__desc">{p.description}</p>
+              <TagList items={p.tech} />
+            </div>
+            {p.image && (
+              <figure className="project__visual">
+                <img src={p.image} alt={p.imageAlt} loading="lazy" />
+              </figure>
+            )}
           </article>
         ))}
       </div>
