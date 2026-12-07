@@ -18,7 +18,7 @@ export default function Projects({ projects }) {
                   <ul className="project__links">
                     {p.links.map((l) => (
                       <li key={l.label}>
-                        <a href={l.href} target="_blank" rel="noopener noreferrer">
+                        <a className={l.label === 'Live app' ? 'project__link--primary' : undefined} href={l.href} target="_blank" rel="noopener noreferrer">
                           {l.label}
                         </a>
                       </li>
