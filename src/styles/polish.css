@@ -1,4 +1,5 @@
 /* Readable neutral styling and project-detail layouts. */
+:root { font-size: 97%; }
 .page { animation: page-arrive 240ms ease-out both; }
 @keyframes page-arrive {
   from { opacity: 0; transform: translateY(5px); }
@@ -9,7 +10,6 @@
 .nav__links ul, .nav__menu { font-size: 0.9rem; }
 .nav__monogram { color: var(--text); }
 .nav__links a[aria-current='page'] { color: var(--text); text-decoration: underline; text-underline-offset: 6px; }
-.section__title { font-size: 1.35rem; }
 .section__title { font-size: 1.35rem; }
 .hero__eyebrow, .hero__image-note { color: var(--muted); font-size: 0.82rem; }
 .hero__eyebrow span { background: var(--text); box-shadow: none; }
