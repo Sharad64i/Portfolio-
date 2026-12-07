@@ -10,7 +10,7 @@ export default function Hero({ profile, socials }) {
           <p className="hero__intro">{profile.intro}</p>
 
           <div className="hero__actions">
-            <a className="btn btn--primary" href="#/projects">
+            <a className="btn btn--primary" href="#projects">
               View Projects
             </a>
             <a className="btn" href={`${base}${profile.resume}`} download>

@@ -4,7 +4,7 @@ export default function ProjectDetail({ project }) {
   return (
     <section className="section project-detail">
       <div className="container">
-        <a className="project-detail__back" href="#/projects">← All projects</a>
+        <a className="project-detail__back" href="#projects">← All projects</a>
         <header className="project-detail__header">
           <div>
             <p className="project-detail__eyebrow">PROJECT DETAILS</p>

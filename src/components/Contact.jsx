@@ -3,7 +3,7 @@ export default function Contact({ email, socials }) {
   const handle = x ? '@' + x.href.split('/').pop() : '';
 
   return (
-    <section className="contact-page__section">
+    <section id="contact" className="contact-page__section">
       <div className="container contact-page__layout">
         <div className="contact-page__copy">
           <a className="contact-page__cta" href={`mailto:${email}`}>

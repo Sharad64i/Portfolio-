@@ -7,7 +7,7 @@ export default function Navbar({ items, page, theme, onToggleTheme }) {
   return (
     <header className={`nav${page === 'contact' ? ' nav--contact' : ''}`}>
       <div className="container nav__inner">
-        <a className="nav__brand" href="#/about" aria-label="Sharad Krishna Singh, About">
+        <a className="nav__brand" href="#about" aria-label="Sharad Krishna Singh, About">
           <span className="nav__monogram">SK</span>
           <span>Sharad Krishna Singh</span>
         </a>
@@ -26,7 +26,7 @@ export default function Navbar({ items, page, theme, onToggleTheme }) {
             {items.map((item) => (
               <li key={item.href}>
                 <a
-                  href={item.href}
+                  href={`#${item.page}`}
                   aria-current={page === item.page ? 'page' : undefined}
                   onClick={() => setOpen(false)}
                 >

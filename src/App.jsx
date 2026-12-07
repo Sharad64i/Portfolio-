@@ -25,25 +25,30 @@ import {
 export default function App() {
   const { theme, toggle } = useTheme();
   const getRoute = () => {
-    const [requestedPage, requestedProject] = window.location.hash.replace(/^#\/?/, '').split('/');
-    const page = navItems.some((item) => item.page === requestedPage) ? requestedPage : 'about';
-    return { page, projectSlug: page === 'projects' ? requestedProject || null : null };
+    const projectMatch = window.location.hash.match(/^#\/projects\/([^/]+)$/);
+    return projectMatch
+      ? { page: 'projects', projectSlug: projectMatch[1] }
+      : { page: 'single', projectSlug: null };
   };
   const [route, setRoute] = useState(getRoute);
   const activeProject = projects.find((project) => project.slug === route.projectSlug);
 
   useEffect(() => {
     const updatePage = () => {
-      if (window.location.hash.startsWith('#/')) setRoute(getRoute());
+      setRoute(getRoute());
     };
     window.addEventListener('hashchange', updatePage);
     return () => window.removeEventListener('hashchange', updatePage);
   }, []);
 
   useEffect(() => {
-    const titles = { about: 'About', skills: 'Skills', projects: 'Projects', experience: 'Experience', contact: 'Contact' };
-    document.title = `${activeProject?.title || titles[route.page]} — ${profile.name}`;
-    window.scrollTo(0, 0);
+    document.title = `${activeProject?.title || 'Portfolio'} — ${profile.name}`;
+    if (route.projectSlug) window.scrollTo(0, 0);
+    else {
+      const anchor = window.location.hash.match(/^#\/?([^/]+)$/)?.[1]
+        || window.location.hash.match(/^#([^/].*)$/)?.[1];
+      if (anchor) document.getElementById(anchor)?.scrollIntoView();
+    }
   }, [route.page, route.projectSlug]);
 
   return (
@@ -53,21 +58,19 @@ export default function App() {
       </a>
       <Navbar items={navItems} page={route.page} theme={theme} onToggleTheme={toggle} />
       <main id="main-content" className={`page page--${route.page}`} key={`${route.page}:${route.projectSlug || ''}`}>
-        {route.page === 'about' && (
+        {route.page === 'projects' && activeProject ? (
+          <ProjectDetail project={activeProject} />
+        ) : (
           <>
             <Hero profile={profile} socials={socials} />
-          </>
-        )}
-        {route.page === 'skills' && <Skills skills={skills} />}
-        {route.page === 'projects' && (activeProject ? <ProjectDetail project={activeProject} /> : <Projects projects={projects} />)}
-        {route.page === 'experience' && (
-          <>
+            <Skills skills={skills} />
+            <Projects projects={projects} />
             <Experience experience={experience} />
             <Education education={education} />
             <Certifications certifications={certifications} />
+            <Contact email={email} socials={socials} />
           </>
         )}
-        {route.page === 'contact' && <Contact email={email} socials={socials} />}
       </main>
       <Footer name={profile.name} socials={socials} email={email} page={route.page} />
     </>

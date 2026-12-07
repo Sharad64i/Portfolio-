@@ -1,6 +1,7 @@
 /* Readable neutral styling and project-detail layouts. */
 :root { font-size: 93%; }
 .page { animation: page-arrive 240ms ease-out both; }
+section[id] { scroll-margin-top: 88px; }
 @keyframes page-arrive {
   from { opacity: 0; transform: translateY(5px); }
   to { opacity: 1; transform: translateY(0); }
@@ -125,7 +126,7 @@
 }
 
 /* Contact is a lighter final page inspired by the supplied reference. */
-.page--contact, .nav--contact, .footer--contact {
+.page--contact, .contact-page__section, .nav--contact, .footer--contact {
   --bg: #e9f7ff;
   --text: #10235f;
   --muted: #344575;
@@ -138,7 +139,7 @@
   --btn-text: #fff;
   --maxw: 1460px;
 }
-.page--contact { background: linear-gradient(145deg, #dff4ff 0%, #f6faff 54%, #fffaf5 100%); }
+.page--contact, .contact-page__section { background: linear-gradient(145deg, #dff4ff 0%, #f6faff 54%, #fffaf5 100%); }
 .nav--contact { background: #e8f6ff; }
 .footer--contact { background: linear-gradient(145deg, #fffaf5, #f0f8ff); }
 .nav--contact .nav__brand, .nav--contact .nav__links a, .footer--contact .footer__links a { color: var(--text); }
