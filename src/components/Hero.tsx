@@ -20,6 +20,9 @@ export default function Hero({ profile, socials }: HeroProps) {
             <a className="btn btn--primary" href="#projects">
               View Projects
             </a>
+            <a className="btn" href={`${base}resume/`}>
+              View Resume
+            </a>
             <a className="btn" href={`${base}${profile.resume}`} download>
               Download Resume
             </a>

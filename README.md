@@ -1,26 +1,24 @@
 # Sharad Krishna Singh — Portfolio
 
-React + Vite + plain CSS.
+React, TypeScript, and Vite portfolio with an interactive resume page.
+
 ## Run locally
+
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # production build in /dist
-npm run preview    # preview the production build
+npm run dev
+npm run typecheck
+npm run build
+npm run build:pages
+npm run preview
 ```
 
-
-## Structure
-```
-public/            resume.pdf, favicon.svg, images/profile.png
-src/
-  components/      Navbar, Hero, Skills, Projects, Experience,
-                   Education, Certifications, Contact, Footer, ...
-  data/content.js  all site content
-  hooks/useTheme.js  dark/light theme (saved in localStorage)
-  styles/          tokens.css, base.css, components.css
-```
+The main portfolio runs at `/`. The standalone interactive resume is served at `/resume/`, and the PDF remains available at `/resume.pdf`.
 
 ## Deploy
-`npm run build`, then upload `/dist` to Netlify, Vercel or GitHub Pages.
-For GitHub Pages under a sub-path, set `base` in `vite.config.js`.
+
+The `Deploy to GitHub Pages` workflow builds the portfolio and publishes `dist/` to:
+
+`https://sharad64i.github.io/Portfolio-/`
+
+For first-time setup, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Subsequent pushes to `main` deploy automatically.

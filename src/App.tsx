@@ -78,7 +78,7 @@ export default function App() {
           </>
         )}
       </main>
-      <Footer name={profile.name} socials={socials} email={email} page={route.page} />
+      <Footer name={profile.name} socials={socials} email={email} />
     </>
   );
 }

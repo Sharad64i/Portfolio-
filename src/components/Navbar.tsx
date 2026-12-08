@@ -13,7 +13,7 @@ export default function Navbar({ items, page, theme, onToggleTheme }: NavbarProp
   const [open, setOpen] = useState(false);
 
   return (
-    <header className={`nav${page === 'contact' ? ' nav--contact' : ''}`}>
+    <header className="nav">
       <div className="container nav__inner">
         <a className="nav__brand" href="#about" aria-label="Sharad Krishna Singh, About">
           <span className="nav__monogram">SK</span>

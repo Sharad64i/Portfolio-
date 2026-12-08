@@ -4,12 +4,11 @@ interface FooterProps {
   name: string;
   socials: SocialLink[];
   email: string;
-  page: string;
 }
 
-export default function Footer({ name, socials, email, page }: FooterProps) {
+export default function Footer({ name, socials, email }: FooterProps) {
   return (
-    <footer className={`footer${page === 'contact' || page === 'single' ? ' footer--contact' : ''}`}>
+    <footer className="footer">
       <div className="container footer__inner">
         <p>
           © {new Date().getFullYear()} {name}

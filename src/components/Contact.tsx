@@ -1,4 +1,5 @@
 import type { SocialLink } from '../types';
+import Section from './Section';
 
 interface ContactProps {
   email: string;
@@ -42,18 +43,10 @@ export default function Contact({ email, socials, resume }: ContactProps) {
   ];
 
   return (
-    <section id="contact" className="contact-page__section">
-      <div className="container contact-page__layout">
-        <div className="contact-page__copy">
-          <header className="contact-page__header">
-            <div className="contact-page__meta">
-              <p className="contact-page__eyebrow">05 / GET IN TOUCH</p>
-              <a className="contact-page__cta" href={`mailto:${email}`}>Open to connect</a>
-            </div>
-            <h1>Let's connect.</h1>
-            <p className="contact-page__intro">Have an idea, opportunity, or just want to talk tech? Reach out.</p>
-          </header>
-
+    <Section id="contact" title="Contact" className="contact-section">
+      <div className="contact-layout">
+        <div className="contact-layout__details">
+          <p className="contact-section__intro">Have an idea, opportunity, or just want to talk tech? Reach out.</p>
           <div className="contact-table-wrap">
             <table className="contact-table">
               <caption className="visually-hidden">Contact details and profile links</caption>
@@ -83,22 +76,16 @@ export default function Contact({ email, socials, resume }: ContactProps) {
           </div>
         </div>
 
-        <section className="networking-feature" aria-labelledby="networking-title">
-          <div className="networking-feature__heading">
-            <h2 id="networking-title">A little networking goes a long way.</h2>
-            <a href={`mailto:${email}`}>Let's connect ↗</a>
-          </div>
-          <figure className="networking-feature__visual">
-            <img
-              src={`${base}images/networking-meetup.png`}
-              alt="Anime-style networking meetup: Sharad shares code with new friends"
-              width="1753"
-              height="897"
-              loading="lazy"
-            />
-          </figure>
-        </section>
+        <figure className="contact-layout__art">
+          <img
+            src={`${base}images/networking-meetup.png`}
+            alt="Anime-style networking meetup: Sharad shares code with new friends"
+            width="1753"
+            height="897"
+            loading="lazy"
+          />
+        </figure>
       </div>
-    </section>
+    </Section>
   );
 }
