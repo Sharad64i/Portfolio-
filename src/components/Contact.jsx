@@ -37,21 +37,32 @@ export default function Contact({ email, socials, resume }) {
             <p className="contact-page__intro">Have an idea, opportunity, or just want to talk tech? Reach out.</p>
           </header>
 
-          <div className="contact-links" aria-label="Contact and profile links">
-            {contactLinks.map((link) => (
-              <a
-                className="contact-link-card"
-                href={link.href}
-                key={link.label}
-                target={link.external ? '_blank' : undefined}
-                rel={link.external ? 'noopener noreferrer' : undefined}
-                download={link.download || undefined}
-              >
-                <span className="contact-link-card__label">{link.label}</span>
-                <strong className="contact-link-card__value">{link.value}</strong>
-                <span className="contact-link-card__action">{link.action}</span>
-              </a>
-            ))}
+          <div className="contact-table-wrap">
+            <table className="contact-table">
+              <caption className="visually-hidden">Contact details and profile links</caption>
+              <thead>
+                <tr><th scope="col">Channel</th><th scope="col">Profile</th><th scope="col">Link</th></tr>
+              </thead>
+              <tbody>
+                {contactLinks.map((link) => (
+                  <tr key={link.label}>
+                    <th scope="row">{link.label}</th>
+                    <td>{link.value}</td>
+                    <td>
+                      <a
+                        className="contact-table__action"
+                        href={link.href}
+                        target={link.external ? '_blank' : undefined}
+                        rel={link.external ? 'noopener noreferrer' : undefined}
+                        download={link.download || undefined}
+                      >
+                        {link.action}
+                      </a>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
 
