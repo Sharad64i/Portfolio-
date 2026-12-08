@@ -1,6 +1,11 @@
-import Section from './Section.jsx';
+import type { SkillGroup } from '../types';
+import Section from './Section';
 
-export default function Skills({ skills }) {
+interface SkillsProps {
+  skills: SkillGroup[];
+}
+
+export default function Skills({ skills }: SkillsProps) {
   const base = import.meta.env.BASE_URL;
 
   return (

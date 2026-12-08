@@ -1,7 +1,15 @@
 import { useState } from 'react';
-import ThemeToggle from './ThemeToggle.jsx';
+import type { NavItem, Theme } from '../types';
+import ThemeToggle from './ThemeToggle';
 
-export default function Navbar({ items, page, theme, onToggleTheme }) {
+interface NavbarProps {
+  items: NavItem[];
+  page: string;
+  theme: Theme;
+  onToggleTheme: () => void;
+}
+
+export default function Navbar({ items, page, theme, onToggleTheme }: NavbarProps) {
   const [open, setOpen] = useState(false);
 
   return (

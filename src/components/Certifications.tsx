@@ -1,6 +1,11 @@
-import Section from './Section.jsx';
+import type { Certification } from '../types';
+import Section from './Section';
 
-export default function Certifications({ certifications }) {
+interface CertificationsProps {
+  certifications: Certification[];
+}
+
+export default function Certifications({ certifications }: CertificationsProps) {
   return (
     <Section id="certifications" title="Certifications">
       <ul className="list">

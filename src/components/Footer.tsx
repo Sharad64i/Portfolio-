@@ -1,4 +1,13 @@
-export default function Footer({ name, socials, email, page }) {
+import type { SocialLink } from '../types';
+
+interface FooterProps {
+  name: string;
+  socials: SocialLink[];
+  email: string;
+  page: string;
+}
+
+export default function Footer({ name, socials, email, page }: FooterProps) {
   return (
     <footer className={`footer${page === 'contact' || page === 'single' ? ' footer--contact' : ''}`}>
       <div className="container footer__inner">

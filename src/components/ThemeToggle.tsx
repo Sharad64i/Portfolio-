@@ -1,4 +1,11 @@
-export default function ThemeToggle({ theme, onToggle }) {
+import type { Theme } from '../types';
+
+interface ThemeToggleProps {
+  theme: Theme;
+  onToggle: () => void;
+}
+
+export default function ThemeToggle({ theme, onToggle }: ThemeToggleProps) {
   const next = theme === 'dark' ? 'light' : 'dark';
   return (
     <button

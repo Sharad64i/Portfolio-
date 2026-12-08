@@ -1,4 +1,10 @@
-export default function ProjectDetail({ project }) {
+import type { Project } from '../types';
+
+interface ProjectDetailProps {
+  project: Project;
+}
+
+export default function ProjectDetail({ project }: ProjectDetailProps) {
   const hasImpacts = project.features?.some((feature) => feature.impact);
 
   return (

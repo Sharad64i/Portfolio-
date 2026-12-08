@@ -1,6 +1,11 @@
-import Section from './Section.jsx';
+import type { EducationEntry } from '../types';
+import Section from './Section';
 
-export default function Education({ education }) {
+interface EducationProps {
+  education: EducationEntry[];
+}
+
+export default function Education({ education }: EducationProps) {
   return (
     <Section id="education" title="Education">
       <ul className="list">

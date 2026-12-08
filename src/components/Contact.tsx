@@ -1,18 +1,35 @@
-export default function Contact({ email, socials, resume }) {
+import type { SocialLink } from '../types';
+
+interface ContactProps {
+  email: string;
+  socials: SocialLink[];
+  resume: string;
+}
+
+interface ContactLink {
+  label: string;
+  value: string;
+  action: string;
+  href: string;
+  external?: boolean;
+  download?: boolean;
+}
+
+export default function Contact({ email, socials, resume }: ContactProps) {
   const base = import.meta.env.BASE_URL;
-  const profileNames = {
+  const profileNames: Record<string, string> = {
     GitHub: 'Sharad64i',
     LinkedIn: 'Sharad Krishna Singh',
     LeetCode: 'Shara64e',
     X: '@Sharad64e',
   };
-  const actionLabels = {
+  const actionLabels: Record<string, string> = {
     GitHub: 'View profile ↗',
     LinkedIn: 'Connect ↗',
     LeetCode: 'View profile ↗',
     X: 'Follow ↗',
   };
-  const contactLinks = [
+  const contactLinks: ContactLink[] = [
     { label: 'Email', value: email, action: 'Send message ↗', href: `mailto:${email}` },
     ...socials.map((social) => ({
       label: social.label === 'X' ? 'X / Twitter' : social.label,

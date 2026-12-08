@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
-import Navbar from './components/Navbar.jsx';
-import Hero from './components/Hero.jsx';
-import Skills from './components/Skills.jsx';
-import Projects from './components/Projects.jsx';
-import ProjectDetail from './components/ProjectDetail.jsx';
-import Experience from './components/Experience.jsx';
-import Education from './components/Education.jsx';
-import Certifications from './components/Certifications.jsx';
-import Contact from './components/Contact.jsx';
-import Footer from './components/Footer.jsx';
-import useTheme from './hooks/useTheme.js';
+import type { Project } from './types';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import ProjectDetail from './components/ProjectDetail';
+import Experience from './components/Experience';
+import Education from './components/Education';
+import Certifications from './components/Certifications';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
+import useTheme from './hooks/useTheme';
 import {
   profile,
   socials,
@@ -20,17 +21,22 @@ import {
   experience,
   education,
   certifications,
-} from './data/content.js';
+} from './data/content';
+
+interface Route {
+  page: 'single' | 'projects';
+  projectSlug: string | null;
+}
 
 export default function App() {
   const { theme, toggle } = useTheme();
-  const getRoute = () => {
+  const getRoute = (): Route => {
     const projectMatch = window.location.hash.match(/^#\/projects\/([^/]+)$/);
     return projectMatch
       ? { page: 'projects', projectSlug: projectMatch[1] }
       : { page: 'single', projectSlug: null };
   };
-  const [route, setRoute] = useState(getRoute);
+  const [route, setRoute] = useState<Route>(getRoute);
   const activeProject = projects.find((project) => project.slug === route.projectSlug);
 
   useEffect(() => {

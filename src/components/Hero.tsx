@@ -1,4 +1,11 @@
-export default function Hero({ profile, socials }) {
+import type { Profile, SocialLink } from '../types';
+
+interface HeroProps {
+  profile: Profile;
+  socials: SocialLink[];
+}
+
+export default function Hero({ profile, socials }: HeroProps) {
   const base = import.meta.env.BASE_URL;
   return (
     <section id="about" className="hero hero--illustration">

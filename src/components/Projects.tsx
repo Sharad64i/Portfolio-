@@ -1,6 +1,11 @@
-import Section from './Section.jsx';
+import type { Project } from '../types';
+import Section from './Section';
 
-export default function Projects({ projects }) {
+interface ProjectsProps {
+  projects: Project[];
+}
+
+export default function Projects({ projects }: ProjectsProps) {
   return (
     <Section id="projects" title="Selected projects">
       <div className="project-grid">

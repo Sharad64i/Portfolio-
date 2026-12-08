@@ -1,4 +1,15 @@
-export const profile = {
+import type {
+  Certification,
+  EducationEntry,
+  ExperienceEntry,
+  NavItem,
+  Profile,
+  Project,
+  SkillGroup,
+  SocialLink,
+} from '../types';
+
+export const profile: Profile = {
   name: 'Sharad Krishna Singh',
   role: 'Computer Science & Engineering · AI & ML',
   intro:
@@ -8,7 +19,7 @@ export const profile = {
   resume: 'resume.pdf',
 };
 
-export const socials = [
+export const socials: SocialLink[] = [
   { label: 'GitHub', href: 'https://github.com/Sharad64i' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sharad-krishna-singh-4376212a1' },
   { label: 'LeetCode', href: 'https://leetcode.com/u/Shara64e/' },
@@ -17,7 +28,7 @@ export const socials = [
 
 export const email = 'sharad64e@gmail.com';
 
-export const navItems = [
+export const navItems: NavItem[] = [
   { label: 'About', href: '#/about', page: 'about' },
   { label: 'Skills', href: '#/skills', page: 'skills' },
   { label: 'Projects', href: '#/projects', page: 'projects' },
@@ -25,7 +36,7 @@ export const navItems = [
   { label: 'Contact', href: '#/contact', page: 'contact' },
 ];
 
-export const skills = [
+export const skills: SkillGroup[] = [
   {
     group: 'Languages',
     items: ['C++', 'Python', 'JavaScript', 'TypeScript', 'SQL'],
@@ -56,7 +67,7 @@ export const skills = [
   },
 ];
 
-export const projects = [
+export const projects: Project[] = [
   {
     slug: 'growing-chapters',
     title: 'Growing Chapters',
@@ -131,7 +142,7 @@ export const projects = [
   },
 ];
 
-export const experience = [
+export const experience: ExperienceEntry[] = [
   {
     role: 'Full Stack Web Developer Intern',
     company: 'Big Berry Pharma Pvt. Ltd.',
@@ -158,7 +169,7 @@ export const experience = [
   },
 ];
 
-export const education = [
+export const education: EducationEntry[] = [
   {
     school: 'KIET Group of Institutions',
     detail: 'B.Tech in Computer Science & Engineering (AI & ML) · CGPA 8.11/10',
@@ -167,7 +178,7 @@ export const education = [
   { school: 'Lucknow Public School', detail: 'Intermediate (Class 12) · 80%', period: '2023' },
 ];
 
-export const certifications = [
+export const certifications: Certification[] = [
   { name: 'AWS Certified Solutions Architect – Associate', date: 'Oct 2026' },
   { name: 'AWS Certified Cloud Practitioner', date: 'Dec 2025' },
 ];

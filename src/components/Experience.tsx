@@ -1,7 +1,12 @@
-import Section from './Section.jsx';
-import TagList from './TagList.jsx';
+import type { ExperienceEntry } from '../types';
+import Section from './Section';
+import TagList from './TagList';
 
-export default function Experience({ experience }) {
+interface ExperienceProps {
+  experience: ExperienceEntry[];
+}
+
+export default function Experience({ experience }: ExperienceProps) {
   return (
     <Section id="experience" title="Experience">
       <div className="stack">
