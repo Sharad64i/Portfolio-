@@ -1,24 +1,83 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sharad Krishna Singh — Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio of Sharad Krishna Singh, a Computer Science (AI & ML) student and full-stack developer."
-    />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/theme-preload.ts"></script>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sharad Krishna Singh — Portfolio</title>
+<meta name="description" content="Sharad Krishna Singh is a Computer Science and AI & ML student building practical software for students, schools, and organizations.">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Instrument+Serif:ital@1&family=Pinyon+Script&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css"></head><body>
+<nav aria-label="Pages"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#concept">WHAT I DO</a><a href="#work">PROJECTS</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a></nav>
+
+<section class="view" id="home">
+<img class="st pop fl" src="/assets/s003.webp" alt="" style="width:clamp(160px,24vw,330px);left:3%;top:14%;--fx:-300px;--d:.1s">
+<img class="st pop fl" src="/assets/s000.webp" alt="" style="width:clamp(150px,22vw,300px);right:3%;top:11%;--fx:300px;--d:.25s">
+<img class="st pop fl" src="/assets/s004.webp" alt="" style="width:clamp(80px,9vw,130px);right:13%;bottom:9%;--fy:300px;--d:.4s">
+<img class="st pop fl" src="/assets/s063.webp" alt="" style="width:clamp(110px,14vw,190px);left:11%;bottom:6%;--fy:300px;--d:.55s">
+<img class="st pop blink" src="/assets/s060.webp" alt="" style="width:80px;left:46%;top:13%;--d:.7s">
+<div><h1>SHARAD<span class="it">Portfolio</span></h1><p>AI · BACKEND · CLOUD</p></div></section>
+
+<section class="view" id="about"><div>
+<h2 class="pop">ABOUT<span class="it">Me</span></h2>
+<p>I’m Sharad, a Computer Science &amp; Engineering student specializing in AI &amp; ML.</p>
+<p>These days I’m building practical products designed to solve real problems at scale—from Growing Chapters, which helps schools support student growth, to tools that make everyday work simpler.</p>
+<p>I enjoy turning ideas into useful software for people and organizations, and learning whatever it takes to make those products work well.</p>
+<button class="pill dl" style="margin-top:14px">Download resume</button></div>
+<div class="aboutart">
+<img class="st pop fl" src="/assets/s008.webp" alt="" style="width:78%;left:6%;top:6%;--d:.1s">
+<img class="st pop fl" src="/assets/s021.webp" alt="" style="width:36%;right:0;top:0;--d:.3s">
+<img class="st pop" src="/assets/s022.webp" alt="" style="width:62%;left:0;bottom:6%;--d:.45s;rotate:-6deg">
+<img class="st pop blink" src="/assets/s050.webp" alt="" style="width:20%;right:6%;bottom:2%;--d:.6s"></div></section>
+
+<section class="view" id="concept"><div>
+<h2 class="pop">FROM CONCEPT<span class="it">to culture</span></h2>
+<p class="lead2">The two kinds of work I keep coming back to.</p>
+<div class="jobs">
+<article class="box rise" style="--d:.15s"><span class="k">01 · AI</span><h3>Intelligent Systems</h3><p>Turning LLMs into useful software: prompt engineering, RAG pipelines, AI agents with tool calling, embeddings and semantic search, shaped by evaluating thousands of real AI responses.</p>
+<div class="track"><div class="belt">LLMs ◆ RAG ◆ LangChain ◆ LangGraph ◆ AI Agents ◆ Tool Calling ◆ Embeddings ◆ ChromaDB ◆ FAISS ◆ </div></div></article>
+<article class="box rise" style="--d:.3s"><span class="k">02 · ENGINEERING</span><h3>Backend &amp; Cloud</h3><p>Building the parts people don’t see: REST APIs, relational schemas, auth and permissions, real-time features over WebSockets, Redis caching, and AWS deployments with Docker and CI/CD.</p>
+<div class="track rev"><div class="belt">Node.js ◆ Express ◆ FastAPI ◆ PostgreSQL ◆ MongoDB ◆ Redis ◆ Socket.IO ◆ AWS ◆ Docker ◆ </div></div></article>
+</div></div>
+<img class="st pop blink" src="/assets/s009.webp" alt="" style="width:clamp(80px,8vw,120px);right:5vw;top:14vh;--d:.4s">
+<img class="st pop fl" src="/assets/s024.webp" alt="" style="width:clamp(110px,12vw,170px);right:8vw;bottom:8vh;--d:.5s"></section>
+
+<section class="view" id="work"><div>
+<h2 class="pop">PROJECT<span class="it">Highlights</span></h2>
+<p class="lead2">Things I’ve built and am building. Open one to see how it works.</p>
+<div class="jobs three">
+<button class="job pop" data-go="gc" style="--d:.1s"><img src="/assets/c2.webp" alt=""><div><span class="k">IN PROGRESS · EDTECH</span><h3>Growing Chapters</h3><div class="co">Learning journey &amp; school management</div><p>AI roadmaps, a student companion and progress insights for Classes 1–12.</p><span class="more">View project →</span></div></button>
+<button class="job pop" data-go="pdf" style="--d:.2s"><img src="/assets/c3.webp" alt=""><div><span class="k">LIVE · BROWSER TOOL</span><h3>Pāne&amp;PDF</h3><div class="co">Privacy-first PDF toolkit</div><p>Merge, split, annotate and compress PDFs without uploading a thing.</p><span class="more">View project →</span></div></button>
+<button class="job pop" data-go="ws" style="--d:.3s"><img src="/assets/c1.webp" alt=""><div><span class="k">IN PROGRESS · SAAS</span><h3>WorkSpace</h3><div class="co">Multi-tenant project management</div><p>Teams, tasks, roles and real-time chat for many organizations.</p><span class="more">View project →</span></div></button>
+</div></div></section>
+
+<section class="view" id="experience"><div>
+<h2 class="pop">WORK<span class="it">Experience</span></h2>
+<p class="lead2">Where I’ve worked so far. Open a role to see what I did.</p>
+<div class="jobs">
+<button class="job pop" data-go="bb" style="--d:.15s"><img src="/assets/c4.webp" alt=""><div><span class="k">INTERNSHIP · MAY – JUN 2026</span><h3>Full Stack Web Developer Intern</h3><div class="co">Big Berry Pharma Pvt. Ltd. · Remote</div><p>Inventory system, AI chatbot and the APIs behind the product catalogue.</p><span class="more">View details →</span></div></button>
+<button class="job pop" data-go="ol" style="--d:.3s"><img src="/assets/c5.webp" alt=""><div><span class="k">AI CODING REVIEW · 2024 – 2025</span><h3>AI Coding Quality Reviewer</h3><div class="co">Outlier · Remote</div><p>Checked and refined AI-generated code and reviewed 500+ responses for accuracy and quality.</p><span class="more">View details →</span></div></button>
+</div></div></section>
+
+<section class="view" id="proj"><div class="ptop">
+<div class="pcol"><img class="cimg pop" alt="" style="--d:.05s"><div class="frame pop" style="--d:.2s"><img alt=""></div><img class="pin pop" src="/assets/pin.webp" alt="" style="--d:.35s"><img class="st pop fl" src="/assets/s063.webp" alt="" style="width:30%;left:58%;bottom:0;z-index:3;--d:.45s"></div>
+<div class="pinfo"><span class="kind"></span><h2 class="pop"></h2><div class="role"></div><p class="desc"></p><p class="sub"></p><div class="pills"></div><button class="cue">Scroll for details ↓</button></div></div>
+<div class="details"><h2></h2><p></p><div class="mods"></div></div>
+<button class="back" data-back>← All projects</button></section>
+
+<section class="view" id="skills"><h2 class="pop">TECH<span class="it">Toolkit</span></h2><div class="notes"></div></section>
+
+<section class="view" id="education"><div>
+<h2 class="pop">EDUCATION</h2>
+<div class="edu">
+<div class="ecard pop" style="--d:.1s"><img src="/assets/s013.webp" alt=""><div><span class="k">SCHOOLING · 2023</span><h3>Lucknow Public School</h3><div class="co">Intermediate (Class 12)</div><p>80% · Lucknow, India</p></div></div>
+<div class="arrow pop" style="--d:.25s" aria-hidden="true">→</div>
+<div class="ecard pop" style="--d:.4s"><img src="/assets/s014.webp" alt=""><div><span class="k">B.TECH · SEP 2024 – JUN 2028</span><h3>KIET Group of Institutions</h3><div class="co">Computer Science &amp; Engineering (AI &amp; ML)</div><p>CGPA 8.11/10 · Affiliated to AKTU · Delhi NCR</p><span class="pill" style="font-size:12px;padding:4px 10px">Currently studying</span></div></div></div>
+<div class="certs pop" style="--d:.55s"><span class="k">CERTIFICATIONS</span><div><span class="pill">AWS Certified Solutions Architect – Associate</span><span class="pill">AWS Certified Cloud Practitioner</span></div></div></div></section>
+
+<section class="view" id="contact">
+<img class="st pop fl" src="/assets/s008.webp" alt="" style="width:clamp(180px,24vw,340px);left:2%;top:14%">
+<img class="st pop fl" src="/assets/s005.webp" alt="" style="width:clamp(150px,19vw,270px);right:3%;top:14%;--d:.15s">
+<img class="st pop blink" src="/assets/s054.webp" alt="" style="width:110px;right:22%;bottom:12%;--d:.3s">
+<img class="st pop fl" src="/assets/s001.webp" alt="" style="width:220px;left:18%;bottom:8%;--d:.45s">
+<div><h2 class="pop">READY TO<br>BUILD WITH ME?</h2>
+<div class="links"><a class="pill" href="mailto:sharad64e@gmail.com">sharad64e@gmail.com</a><a class="pill" href="https://linkedin.com/in/sharad-krishna-singh-4376212a1">LinkedIn</a><a class="pill" href="https://github.com/Sharad64i">GitHub</a><a class="pill" href="https://leetcode.com/u/Shara64e/">LeetCode</a><a class="pill" href="https://x.com/Sharad64e">X</a><button class="pill dl">Download resume</button></div></div></section>
+
+<div class="pager"><span class="hint2">scroll or ← →</span><button id="prev" aria-label="Previous page">←</button><button id="next" aria-label="Next page">→</button></div>
+<div class="toast" role="status"></div>
+<script type="module" src="/src/main.ts"></script></body></html>
